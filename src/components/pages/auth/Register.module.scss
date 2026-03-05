@@ -1,0 +1,121 @@
+.Register {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  .content {
+    width: 100%;
+    max-width: 400px;
+    margin: 0 auto;
+    background: #ffffff;
+    padding: 40px;
+    border-radius: 16px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  }
+
+  .form {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+
+    h2 {
+      margin: 0;
+      font-size: 26px;
+      color: #1a1a1a;
+      text-align: center;
+    }
+
+    p {
+      text-align: center;
+      font-size: 14px;
+      color: #666;
+      margin-bottom: 20px;
+    }
+  }
+
+  .inputField {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+
+    label {
+      font-size: 14px;
+      font-weight: 500;
+      color: #333;
+    }
+
+    input {
+      padding: 12px 16px;
+      border: 1.5px solid #e0e0e0;
+      border-radius: 10px;
+      font-size: 15px;
+      transition: all 0.3s ease;
+
+      &:focus {
+        outline: none;
+        border-color: #007bff;
+        box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.1);
+      }
+
+      &.errorInput {
+        border-color: #ff4d4f;
+      }
+    }
+
+    span {
+      color: #ff4d4f;
+      font-size: 12px;
+    }
+  }
+
+  button {
+    margin-top: 15px;
+    padding: 9px;
+    background-color: #9cd559;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition:
+      transform 0.1s active,
+      background 0.2s;
+
+    &:hover {
+      background-color: #9cd559;
+    }
+
+    &:disabled {
+      background-color: #e2e2e28f;
+      cursor: not-allowed;
+    }
+  }
+
+  .footer {
+    text-align: center;
+    font-size: 14px;
+    color: #666;
+    margin-top: 10px;
+
+    a {
+      color: #007bff;
+      text-decoration: none;
+      font-weight: 500;
+      &:hover {
+        text-decoration: underline;
+      }
+    }
+  }
+}
+
+.toggleLink {
+  color: #007bff;
+  cursor: pointer;
+  font-weight: 600;
+  margin-left: 5px;
+  &:hover {
+    text-decoration: underline;
+  }
+}

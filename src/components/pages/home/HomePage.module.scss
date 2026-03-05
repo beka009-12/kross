@@ -1,0 +1,54 @@
+.homePage {
+  .wrapper {
+    border-radius: 0 0 20px 20px;
+    min-height: 70vh;
+    background: #ffffff;
+    padding: 45px 60px;
+    box-shadow: 0px 10px 20px rgba(0, 0, 0, 0.04);
+
+    h1 {
+      font-size: 32px;
+      font-weight: 700;
+    }
+  }
+
+  .searchWrapper {
+    position: relative;
+    display: flex;
+    align-items: center;
+    width: 100%;
+    max-width: 250px;
+
+    .searchIcon {
+      position: absolute;
+      left: 15px;
+      pointer-events: none;
+    }
+
+    input {
+      width: 100%;
+      padding: 13px 15px 13px 45px;
+      border: 1px solid #f3f3f3;
+      border-radius: 10px;
+      font-size: 14px;
+      outline: none;
+      transition: all 0.2s ease-in-out;
+
+      &::placeholder {
+        color: #c4c4c4;
+      }
+
+      &:focus {
+        border-color: #e2e2e2;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.02);
+      }
+    }
+  }
+
+  .gridCards {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 40px;
+    row-gap: 50px;
+  }
+}
